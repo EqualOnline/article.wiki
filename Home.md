@@ -1,5 +1,5 @@
 **# How to Select Best Personal Scale**
-
+![](https://cdn.shopaccino.com/equalequip/articles/psb02-618873_l.jpg)
 With the new generation of bathroom scales, you can measure everything from your body fat and BMI to your heart rate. Just like smart watches, they can do more than just tell time. A few employers offer health monitoring systems that link to your smartphone and other devices so you can monitor all aspects of your health, such as bone density, hydration, and muscle mass.
 You can even see the weather forecast on some smart scales - handy when packing for a run. Some people, however, will still prefer a simple weight scale.
 You should look for scales that display clearly and are easy to use. It is also important to consider scale size, choose a scale that is big and sturdy enough for the person you are planning on using. Weighing accurately won't be possible with scales that don't have enough space for your feet, and we don't want scales that break after only one use, anyway.
